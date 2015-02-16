@@ -1,6 +1,6 @@
 Please fill out this table with your limelight-embedded Raspberry Pi setup. Instructions for information to put in some of the numbered columns as follows:
 
-Column 6: For Raspbian version, see [release notes](http://downloads.raspberrypi.org/raspbian/release_notes.txt).
+Column 6: For Raspbian version, see [release notes](http://downloads.raspberrypi.org/raspbian/release_notes.txt). Please ensure you have flashed the most recent version and put a new, clean install on your SD card.
 
 Column 7: Output of `vcgencmd get_config int` command. See [Raspberry Pi config](http://elinux.org/RPiconfig)
 
