@@ -1,4 +1,4 @@
-## Xbox 360 Wireless controller for PC in Raspbian
+## Xbox 360 Wireless (for PC) controller in Raspbian
 * Remove xpad kernel module: `sudo modprobe -r xpad`
 
 * Blacklist xpad kernel module: `sudo nano /etc/modprobe.d/gamepad.conf`. Add the line `blacklist xpad`, save and exit.
