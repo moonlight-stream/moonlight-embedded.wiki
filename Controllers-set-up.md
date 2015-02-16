@@ -47,7 +47,7 @@ Or by setting the dpad as a button input:
 `xboxdrv --trigger-as-button --deadzone 4000 --dpad-as-button`
 
 ###Issues
-Sometimes buttons or directions are read incorrectly.
+Sometimes buttons or directions are read incorrectly and can depend on the game. Usually fixed using different remapping options for xboxdrv.
 
 LED ring keeps flashing as though searching for a connection, even when setting `--led 2` option.
 
