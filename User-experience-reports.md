@@ -1,4 +1,4 @@
-Please fill out this table with your limelight-embedded Raspberry Pi setup. Instructions for information to put in some of the numbered columns are as follows:
+Please fill out this table with your limelight-embedded Raspberry Pi setup. When editing this page to add your details, fill out the next row of empty columns below the previous user. Empty columns look like this: |   |   |   |. If there are no empty columns, please just add another row. Instructions for information to put in some of the numbered columns are as follows:
 
 Column 6: For Raspbian version, see [release notes](http://downloads.raspberrypi.org/raspbian/release_notes.txt). Please ensure you have flashed the most recent version and put a new, clean install on your SD card.
 
