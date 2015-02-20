@@ -1,14 +1,14 @@
 Please fill out this table with your limelight-embedded Raspberry Pi setup. When editing this page to add your details, fill out the next row of empty columns below the previous user. Empty columns look like this: |   |   |   |. If there are no empty columns, please just add another row. Instructions for information to put in some of the numbered columns are as follows:
 
-Column 6: For Raspbian version, see [release notes](http://downloads.raspberrypi.org/raspbian/release_notes.txt). Please ensure you have flashed the most recent version and put a new, clean install on your SD card.
+Column 8: For Raspbian version, see [release notes](http://downloads.raspberrypi.org/raspbian/release_notes.txt). Please ensure you have flashed the most recent version and put a new, clean install on your SD card.
 
-Column 7: Output of `vcgencmd get_config int` command. See [Raspberry Pi config](http://elinux.org/RPiconfig)
+Column 9: Output of `vcgencmd get_config int` command. See [Raspberry Pi config](http://elinux.org/RPiconfig)
 
-Column 8: Output of `uname -a` command.
+Column 10: Output of `uname -a` command.
 
-Column 9: Output of `vcgencmd version` command.
+Column 11: Output of `vcgencmd version` command.
 
-Column 11: Please detail which USB devices are attached to the RPi.
+Column 13: Please detail which USB devices are attached to the RPi.
 
 |Username|Date tested|PC OS version|NVidia driver version|Geforce Experience version|Limelight version|RPi hardware version|RPi OS & release date|RPi config|RPi kernel|RPi firmware|Network|RPi USB devices|RPi PSU output rating|Limelight experience / Specific game issues|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
