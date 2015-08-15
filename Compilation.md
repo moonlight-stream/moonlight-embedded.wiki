@@ -13,6 +13,13 @@ make
 make install
 ```
 
+### Raspbian
+
+Debian required a patch to compile correctly. This patch is available in /debian/patches. A .deb package can automatically be created by running:
+```
+fakeroot debian/rules binary
+```
+
 ## Dependencies
 
 ### ArchLinux
@@ -58,3 +65,5 @@ For compilation and development you also need:
 * cmake
 * rbp-userland-dev-osmc (Raspberry Pi and OSMC)
 * libraspberrypi-dev (Raspberry Pi and Raspbian)
+* fakeroot (Package creation)
+* debhelper (Package creation)
