@@ -2,10 +2,16 @@
 
 Packages are available for the Debian based distro's Raspbian and OSMC.
 
-Add this line to your `/etc/apt/sources.list`
+Add this line to your `/etc/apt/sources.list` for Debian Wheezy based distributions
 
 ```
 deb http://archive.itimmer.nl/raspbian/moonlight wheezy main
+```
+
+Add this line to your `/etc/apt/sources.list` for Debian Jessie based distributions
+
+```
+deb http://archive.itimmer.nl/raspbian/moonlight jessie main
 ```
 
 Install the package using
