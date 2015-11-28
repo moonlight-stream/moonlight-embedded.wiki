@@ -35,6 +35,7 @@ pacman -S (package list)
 * libevdev
 * raspberrypi-firmware-tools (Raspberry Pi)
 * imx-vpu (iMX.6)
+* linux-headers-imx6-cubox-dt (iMX.6)
 
 For compilation and development you also need:
 * cmake
