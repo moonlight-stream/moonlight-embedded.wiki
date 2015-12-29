@@ -64,6 +64,7 @@ For compilation and development you also need:
 * libcurl4-openssl-dev
 * libevdev-dev
 * libexpat1-dev
+* libpulse-dev
 * cmake
 * rbp-userland-dev-osmc (Raspberry Pi and OSMC)
 * libraspberrypi-dev (Raspberry Pi and Raspbian)
