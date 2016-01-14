@@ -1,6 +1,6 @@
 ## Raspbian/OSMC
 
-Packages are available for the Debian based distro's Raspbian and OSMC.
+Packages are available for the Debian based distros Raspbian and OSMC.
 
 Add this line to your `/etc/apt/sources.list` for Debian Wheezy based distributions
 
