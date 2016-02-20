@@ -15,7 +15,7 @@ make install
 
 ### Raspbian
 
-Debian required a patch to compile correctly. This patch is available in /debian/patches. A .deb package can automatically be created by running:
+Debian required a patch to compile correctly. This patch is available in /debian/patches in the debian/wheezy and debian/jessie branch. A .deb package can automatically be created by running:
 ```
 fakeroot debian/rules binary
 ```
