@@ -65,6 +65,7 @@ For compilation and development you also need:
 * libevdev-dev
 * libexpat1-dev
 * libpulse-dev
+* uuid-dev
 * cmake
 * rbp-userland-dev-osmc (Raspberry Pi and OSMC)
 * libraspberrypi-dev (Raspberry Pi and Raspbian)
