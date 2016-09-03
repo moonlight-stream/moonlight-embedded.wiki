@@ -2,7 +2,7 @@ Please fill out this table with your limelight-embedded Raspberry Pi setup. When
 
 Column 8: For Raspbian version, see [release notes](http://downloads.raspberrypi.org/raspbian/release_notes.txt). Please ensure you have flashed the most recent version and put a new, clean install on your SD card.
 
-Column 9: Output of `vcgencmd get_config int` command. See [Raspberry Pi config](http://elinux.org/RPiconfig)
+Column 9: Output of `vcgencmd get_config int | tr '\n' ' '` command. See [Raspberry Pi config](http://elinux.org/RPiconfig)
 
 Column 10: Output of `uname -a` command.
 
