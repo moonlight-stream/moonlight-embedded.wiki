@@ -21,6 +21,8 @@ apt-get update
 apt-get install moonlight-embedded
 ```
 
+TODO: Provide the GPG key signing these packages.
+
 ## ArchLinux
 
 Source package for ArchLinux is available in [AUR](https://aur.archlinux.org/packages/moonlight-embedded/)
