@@ -70,6 +70,8 @@ For compilation and development you also need:
 * uuid-dev
 * libenet-dev
 * cmake
+* gcc
+* g++
 * rbp-userland-dev-osmc (Raspberry Pi and OSMC)
 * libraspberrypi-dev (Raspberry Pi and Raspbian)
 * fakeroot (Package creation)
