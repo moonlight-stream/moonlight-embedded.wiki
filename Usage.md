@@ -1,38 +1,51 @@
 ## Usage
-	Usage: moonlight [options] host
+	Usage: moonlight [action] (options) [host]
+	moonlight [configfile]
 
-	Actions:
+	Actions
 
-	map Create mapping file for gamepad
 	pair Pair device with computer
+	unpair Unpair device with computer
 	stream Stream computer to device
 	list List available games and applications
 	quit Quit the application or game being streamed
 	help Show this help
 
-	Global options:
+	Global Options
 
 	-config <config> Load configuration file
-	-save <config> Save configuration file
+	-save <config> ave configuration file
+	-verbose Enable verbose output
+	-debug Enable verbose and debug output
 
-	Streaming options:
+	Streaming options
 
-	-720 Use 1280x720 resolution (default)
+	-720 Use 1280x720 resolution [default]
 	-1080 Use 1920x1080 resolution
+	-4k Use 3840x2160 resolution
 	-width <width> Horizontal resolution (default 1280)
 	-height <height> Vertical resolution (default 720)
-	-30fps Use 30fps
-	-60fps Use 60fps (default)
+	-fps <fps> Specify the fps to use (default -1)
 	-bitrate <bitrate> Specify the bitrate in Kbps
 	-packetsize <size> Specify the maximum packetsize in bytes
+	-codec <codec> Select used codec: auto/h264/h265 (default auto)
+	-remote Enable remote optimizations
 	-app <app> Name of app to stream
 	-nosops Don't allow GFE to modify game settings
 	-localaudio Play audio locally
-	-keydir <directory>\tLoad encryption keys from directory
+	-surround Stream 5.1 surround sound (requires GFE 2.7)
+	-keydir <directory> Load encryption keys from directory
+	-mapping <file> Use <file> as gamepad mappings configuration file
+	-platform <system> Specify system used for audio, video and input: pi/imx/aml/x11/x11_vdpau/sdl/fake (default auto)
+	-unsupported Try streaming if GFE version is unsupported
 
-	I/O options:
-	-mapping <file> Use <file> as gamepad mapping configuration file (use before -input)
+	WM options (SDL and X11 only)
+
+	-windowed Display screen in a window
+
+	I/O options (Not for SDL)
+
 	-input <device> Use <device> as input. Can be used multiple times
-	-audio <device> Use <device> as ALSA audio output device (default sysdefault)
+	-audio <device> Use <device> as audio output device
 
-	Use Ctrl+Alt+Shift+Q to exit streaming session
+	Use Ctrl+Alt+Shift+Q or Play+Back+LeftShoulder+RightShoulder to exit streaming session
