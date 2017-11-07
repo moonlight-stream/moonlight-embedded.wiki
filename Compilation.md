@@ -49,7 +49,7 @@ apt-get install (package list)
 * libopus0
 * libexpat1
 * libasound2
-* libudev0
+* libudev0 or libudev1
 * libavahi-client3
 * libcurl3
 * libevdev2
