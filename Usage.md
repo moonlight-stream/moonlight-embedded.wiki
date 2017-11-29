@@ -9,6 +9,7 @@
 	stream Stream computer to device
 	list List available games and applications
 	quit Quit the application or game being streamed
+	map Create mapping file for gamepad
 	help Show this help
 
 	Global Options
