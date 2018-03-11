@@ -24,8 +24,8 @@ sudo apt-key add itimmer.gpg
 Install the package using
 
 ```
-apt-get update
-apt-get install moonlight-embedded
+sudo apt-get update
+sudo apt-get install moonlight-embedded
 ```
 
 ## ArchLinux
