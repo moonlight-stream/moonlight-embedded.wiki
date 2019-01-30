@@ -39,6 +39,7 @@
 	-mapping <file> Use <file> as gamepad mappings configuration file
 	-platform <system> Specify system used for audio, video and input: pi/imx/aml/x11/x11_vdpau/sdl/fake (default auto)
 	-unsupported Try streaming if GFE version is unsupported
+	-quitappafter Send quit app request to remote after quitting session
 
 	WM options (SDL and X11 only)
 
