@@ -30,7 +30,7 @@ make
 sudo make install
 sudo ldconfig
 ```
-5) Lastly, reboot your machine:
+5) Lastly, reboot your machine for all the changes to take effect:
 ```
 sudo shutdown -r now
 ```
