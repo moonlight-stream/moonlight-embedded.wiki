@@ -20,15 +20,15 @@ _sudo apt-get install libraspberrypi-dev_
 
 4) Then donwload the moonlight-embedded sources, compile and install it with these commands:
 
-_git clone https://github.com/irtimmer/moonlight-embedded.git_
-_cd moonlight-embedded_
-_git submodule update --init_
-_mkdir build_
-_cd build/_
-_cmake ../_
-_make_
-_sudo make install_
-_sudo ldconfig_
+git clone https://github.com/irtimmer/moonlight-embedded.git
+cd moonlight-embedded
+git submodule update --init
+mkdir build
+cd build/
+cmake ../
+make
+sudo make install
+sudo ldconfig
 
 5) Lastly, reboot your machine:
 
