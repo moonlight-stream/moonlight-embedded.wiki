@@ -1,4 +1,4 @@
-A lot of people are having problems in compiling and installing moonlight-embedded from source. Based on [https://github.com/irtimmer/moonlight-embedded/issues/716#issuecomment-445205242](the instructions from this post):
+A lot of people are having problems in compiling and installing moonlight-embedded from source. Based on [the instructions from this post](https://github.com/irtimmer/moonlight-embedded/issues/716#issuecomment-445205242):
 
 1) First of all, make sure you uninstall previous moonlight-embedded version:
 ```
