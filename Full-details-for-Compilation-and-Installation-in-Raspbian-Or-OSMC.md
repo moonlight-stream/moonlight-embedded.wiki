@@ -2,7 +2,7 @@ A lot of people are having problems in "compiling" and installing moonlight-embe
 
 1) First of all make sure you uninstall previous moonlight-embedded version (if) installed to keep things clear (if you have a new raspbian/osmc image omit this and go directly to step 2):
 
-sudo apt-get purge moonlight-embedded
+**sudo apt-get purge moonlight-embedded**
 
 2) Then you have to:
 
