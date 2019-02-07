@@ -21,13 +21,21 @@ Or if you have Raspbian image:
 4) Then donwload the moonlight-embedded sources, compile and install it with these commands:
 
 **git clone https://github.com/irtimmer/moonlight-embedded.git**
+
 **cd moonlight-embedded**
+
 **git submodule update --init**
+
 **mkdir build**
+
 **cd build/**
+
 **cmake ../**
+
 **make**
+
 **sudo make install**
+
 **sudo ldconfig**
 
 5) Lastly, reboot your machine:
