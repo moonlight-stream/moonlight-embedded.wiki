@@ -45,4 +45,4 @@ Or if you have Raspbian image:
 
 Hope this helps:)
 
-*Kudos to @lukamilosevic from here https://github.com/irtimmer/moonlight-embedded/issues/716#issuecomment-449522990
+*Kudos to @posti85 from here https://github.com/irtimmer/moonlight-embedded/issues/716#issuecomment-445205242
