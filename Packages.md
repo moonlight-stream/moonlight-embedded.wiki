@@ -2,10 +2,10 @@
 
 Packages are available for the Debian based distro Raspbian.
 
-Add this line to your `/etc/apt/sources.list` file for Raspbian Stretch based distributions
+Add this line to your `/etc/apt/sources.list` file for Raspbian Buster based distributions
 
 ```
-deb http://archive.itimmer.nl/raspbian/moonlight stretch main
+deb http://archive.itimmer.nl/raspbian/moonlight buster main
 ```
 
 Add this line to your `/etc/apt/sources.list` file for Raspbian Jessie based distributions
