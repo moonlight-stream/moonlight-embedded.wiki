@@ -51,7 +51,7 @@ apt-get install (package list)
 * libasound2
 * libudev0 or libudev1
 * libavahi-client3
-* libcurl3
+* libcurl4
 * libevdev2
 * libenet7
 * rbp-userland-osmc (Raspberry Pi and OSMC)
