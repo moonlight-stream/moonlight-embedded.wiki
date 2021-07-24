@@ -33,7 +33,6 @@ pacman -S (package list)
 * alsa-lib
 * avahi
 * libevdev
-* enet
 * raspberrypi-firmware-tools (Raspberry Pi)
 * imx-vpu (iMX.6)
 * linux-headers-imx6-cubox-dt (iMX.6)
@@ -53,7 +52,6 @@ apt-get install (package list)
 * libavahi-client3
 * libcurl4
 * libevdev2
-* libenet7
 * rbp-userland-osmc (Raspberry Pi and OSMC)
 * libraspberrypi0 (Raspberry Pi and Raspbian)
 
@@ -68,7 +66,6 @@ For compilation and development you also need:
 * libexpat1-dev
 * libpulse-dev
 * uuid-dev
-* libenet-dev
 * cmake
 * gcc
 * g++
