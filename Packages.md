@@ -8,7 +8,7 @@ Packages are available for the Debian based distro Raspbian.
 
 Run this command to add the Raspbian repository:
 ```
-curl -1sLf 'https://dl.cloudsmith.io/public/moonlight-game-streaming/moonlight-embedded/setup.deb.sh' | sudo -E bash
+curl -1sLf 'https://dl.cloudsmith.io/public/moonlight-game-streaming/moonlight-embedded/setup.deb.sh' | distro=raspbian codename=buster sudo -E bash
 ```
 
 Install the package using
