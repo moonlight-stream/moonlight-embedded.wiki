@@ -11,8 +11,13 @@ sudo apt-get update
 sudo apt-get install git libopus0 libexpat1 libasound2 libudev1 libavahi-client3 libcurl4 libevdev2 libssl-dev libopus-dev libasound2-dev libudev-dev libavahi-client-dev libcurl4-openssl-dev libevdev-dev libexpat1-dev libpulse-dev uuid-dev cmake make gcc g++
 ```
 3) Also, if you have OSMC:
+for Pi (2-4)
 ```
-sudo apt-get install rbp-userland-dev-osmc
+sudo apt-get install rbp2-userland-dev-osmc
+```
+for Vero4k(+)
+```
+sudo apt-get install vero3-userland-dev-osmc libamcodec-dev-osmc
 ```
 Or if you have Raspbian:
 ```
